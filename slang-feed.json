@@ -1,0 +1,82 @@
+{
+ "checked": "2026-12-24",
+ "items": [
+  {
+   "key":"clutch","lang":"en","group":"游戏","topics":["gaming"],"target":"clutch","title":"夸队友在劣势下翻盘",
+   "register":"英语游戏圈 · 和队友说","tip":"clutch 指在压力下打出决定胜负的表现。队友一打多逆转时可以直接喊 Nice clutch! 普通赢一局说 Nice round 就够了。",
+   "match":["won the round alone","won a one versus two","last player standing","won the round by myself","一打二","一打三","残局翻盘","极限反杀"],
+   "published":"2026-09-11","publisher":"VALORANT Esports","url":"https://valorantesports.com/en-US/news/champions-shanghai-everything-you-need-to-know",
+   "examples":[["队友一打二赢了关键局，趁下一轮开始前夸他一句。","Nice clutch! You saved the round.","Great job winning that round on your own."],["跟朋友复盘最后一局，说那次逆转太精彩了。","That last clutch was unreal.","That comeback at the end was amazing."]]
+  },
+  {
+   "key":"side-quest","lang":"en","group":"朋友","topics":["outings","gaming","coffee"],"target":"side quest","title":"把临时起意的事说成支线任务",
+   "register":"英语日常 · 朋友间的游戏比喻","tip":"用游戏里的支线任务打趣计划外的小冒险。跟熟悉游戏的朋友说最容易会心一笑，正式解释迟到时请直接说原因。",
+   "match":["ended up at","made a detour","took a detour","ended up going to","临时起意","顺路去","临时绕道"],
+   "published":"2026-11-24","publisher":"Dazed","url":"https://www.dazeddigital.com/life-culture/article/71405/1/when-did-everything-become-a-side-quest-tiktok-trend-gen-z-hobbies",
+   "examples":[["本来只打算买咖啡，结果跑去逛了家唱片店。跟朋友打趣一句。","My coffee run turned into a side quest at a record store.","I went out for coffee and ended up browsing a record store."],["朋友问你们为什么绕了路。说你们临时跑去找城里最好吃的蛋挞。","We went on a side quest to find the best egg tarts in town.","We took a detour to look for the best egg tarts in town."]]
+  },
+  {
+   "key":"sleepmaxxing","lang":"en","group":"网络","topics":["sleep","wellness"],"target":"sleepmaxxing","title":"打趣自己最近很讲究睡眠",
+   "register":"英语网络梗 · 跟朋友自嘲","tip":"把 sleep 和 maxxing 拼在一起，夸张地说自己想把睡眠优化到极致。只想表达困了就说 I'm sleepy。这里聊的是玩笑用法。",
+   "match":["improve my sleep","better sleep routine","fix my sleep schedule","optimize my sleep","优化睡眠","改善睡眠","调整作息"],
+   "published":"2026-12-15","publisher":"TIME","url":"https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam/",
+   "examples":[["朋友发现你买了遮光窗帘和眼罩。自嘲最近在努力把觉睡好。","Blackout curtains and a sleep mask. I'm sleepmaxxing now.","I'm trying to sleep better, so I bought blackout curtains and a sleep mask."],["朋友问今晚为什么这么早关手机，开玩笑说你在优化睡眠。","I'm sleepmaxxing, so my phone's going off early tonight.","I'm turning my phone off early tonight to try to sleep better."]]
+  },
+  {
+   "key":"unc-status","lang":"en","group":"朋友","topics":["online"],"target":"unc status","title":"自嘲自己开始跟不上年轻人的节奏",
+   "register":"美国年轻人网络口语 · 自嘲","tip":"unc 来自 uncle。用 unc status 自嘲自己像个大叔、有点跟不上潮流。直接给别人贴这个标签容易冒犯。",
+   "match":["i feel old","i'm getting old","too old for this","i don't get these memes","感觉自己老了","跟不上这些梗"],
+   "published":"2026-12-15","publisher":"USA TODAY · AOL","url":"https://www.aol.com/articles/gen-alpha-slang-got-even-141555000.html",
+   "examples":[["朋友准备出门玩，你九点就想睡觉。拿自己开个玩笑。","Bed by nine? I've officially reached unc status.","I feel old. I'm ready for bed at nine."],["群里发的梗你全看不懂。自嘲一句。","I don't get a single one of these memes. Unc status confirmed.","I feel a bit out of touch. I don't understand these memes."]]
+  },
+  {
+   "key":"best-friend","lang":"yue","group":"朋友","topics":["friends","outings"],"target":"老best","title":"跟熟人介绍相识很久的好友",
+   "register":"香港粤语 · 中英夹杂","tip":"老best 说的是关系很铁的朋友，语气亲昵。正式介绍时用「好朋友」比较稳妥。",
+   "match":["好朋友","最好嘅朋友","死黨","好老友","好兄弟"],
+   "published":"2026-12-15","publisher":"Cosmopolitan 香港","url":"https://www.cosmopolitan.com.hk/lifestyle/genz-00-generation-popular-slang",
+   "examples":[["在聚会上介绍你从中学就认识的好友。","佢係我中學識嘅老best呀。","佢係我中學識嘅好朋友。"],["周六想约最要好的朋友去喝茶，跟室友说一声。","我星期六約咗老best去飲茶。","我星期六約咗好朋友去飲茶。"]]
+  },
+  {
+   "key":"dopagaki","lang":"ja","group":"网络","topics":["online","sleep"],"target":"ドパガキ","title":"自嘲一刷短视频就停不下来",
+   "register":"日本年轻人网络梗 · 限自嘲","tip":"用来自嘲习惯了快速刺激，忍不住一直刷短视频。「ガキ」有贬义，不要用来称呼同事或不熟的人。",
+   "match":["ショート動画","倍速で見る","刷短视频","短视频停不下来"],
+   "published":"2026-12-09","publisher":"繊研新聞 · SHIBUYA109 lab.","url":"https://senken.co.jp/posts/shibuya109lab-261209",
+   "examples":[["等车时你连一分钟都闲不住，总想点开短视频。跟朋友自嘲。","待ち時間が一分でも動画見ちゃう。私、ドパガキかも。","一分でも時間が空くと、つい動画を見ちゃうんだ。"],["电影还没到正片，你就想掏手机刷短视频。跟好友自嘲。","予告編の間にもうショート動画見たくなる。完全にドパガキだわ。","予告編の間にも、つい短い動画が見たくなっちゃう。"]]
+  },
+  {
+   "key":"chetado","lang":"es","group":"游戏","topics":["gaming"],"target":"estar chetado","title":"吐槽游戏角色强过头",
+   "register":"西语游戏圈 · 队友闲聊","tip":"说装备或角色强得有点不公平。形容词跟名词配合，personaje 用 chetado，arma 用 chetada。没必要暗示玩家作弊。",
+   "match":["demasiado fuerte","demasiado poderoso","no está equilibrado","太强了","强得离谱"],
+   "published":"2026-09-26","publisher":"El Financiero · EFE","url":"https://www.elfinanciero.com.mx/el-preguntario/2026/09/26/diccionario-generacion-alfa-palabras-significado/",
+   "examples":[["新角色刚上线，你觉得他强得不平衡，跟队友吐槽。","El personaje nuevo está chetado.","El personaje nuevo es demasiado fuerte."],["朋友问你对这件武器的看法。说更新之后它强过头了。","Esta arma está chetada desde la actualización.","Esta arma es demasiado potente desde la actualización."]]
+  },
+  {
+   "key":"doomscrolling","lang":"en","group":"网络","topics":["online","sleep"],"target":"doomscrolling","title":"说自己忍不住一直刷坏消息",
+   "register":"英美日常口语 · 和朋友聊上网习惯","tip":"看到一条坏消息又接着往下刷，停不下来，就可以说 I kept doomscrolling。只是在刷搞笑视频，用 scrolling 就够了。",
+   "match":["scrolling through bad news","reading one bad story after another","couldn't stop reading the news","kept checking the bad news","一直刷负面新闻","刷坏消息","越刷越焦虑"],
+   "published":"2026-12-08","publisher":"The Guardian","url":"https://www.theguardian.com/music/2026/dec/08/singing-is-for-life-not-just-for-christmas-gareth-malone",
+   "examples":[["昨晚本想看一眼新闻，结果一直刷坏消息到两点。","I ended up doomscrolling till two last night.","I kept reading bad news online until two last night."],["朋友问你为什么把手机收起来。说你不想再接着刷坏消息了。","I'm putting my phone away so I can stop doomscrolling.","I'm putting my phone away so I'll stop scrolling through bad news."]]
+  },
+  {
+   "key":"da-ka","lang":"yue","group":"朋友","topics":["outings","friends"],"target":"打卡","title":"约朋友去热门景点拍照留念",
+   "register":"香港粤语 · 朋友相约出游","tip":"聊出游时，「去打卡」常指特意到某个地方拍照留念，不一定要发上网。说「返工打卡」则是上下班登记出勤。",
+   "match":["去影相留念","去嗰度影相","去影聖誕燈飾","去影張相","去影吓相","去景点拍照","拍照留念","去拍圣诞灯饰"],
+   "published":"2026-12-24","publisher":"香港01","url":"https://www.hk01.com/社會新聞/60425258/聖誕節好去處-平安夜啟德辦無人機表演-一文看清13大必去打卡點",
+   "examples":[["路过一面彩绘墙，问朋友要不要过去拍照。","幅牆咁靚，去唔去打卡呀？","幅牆咁靚，去唔去影張相呀？"],["约朋友吃完饭去海边的圣诞树前合影。","食完飯一齊去海旁棵聖誕樹度打卡吖！","食完飯一齊去海旁棵聖誕樹度影張合照吖！"]]
+  },
+  {
+   "key":"serokatsu","lang":"ja","group":"朋友","topics":["wellness","outings"],"target":"セロ活","title":"约朋友放下手机，出门散步换换心情",
+   "register":"日本年轻人口语 · 朋友间轻松提议","tip":"「セロ活」（せろかつ）是给散步、做手工等放松活动起的流行叫法。想让朋友听懂，顺带说出具体活动。别把这个说法当成医学功效。",
+   "match":["スマホから離れて","スマホを置いて散歩","散歩して気分転換","のんびり散歩したい","放下手机去散步","散步换换心情","远离手机放松"],
+   "published":"2026-12-09","publisher":"繊研新聞 · SHIBUYA109 lab.","url":"https://senken.co.jp/posts/shibuya109lab-261209",
+   "examples":[["邀请朋友周日早上沿河散步，放松一下。","日曜の朝、川沿いを歩いてセロ活しない？","日曜の朝、川沿いを散歩して気分転換しない？"],["朋友问你最近怎么放松。说你会收起手机，慢慢织东西。","最近のセロ活は、スマホを置いて編み物すること。","最近はスマホを置いて、編み物をしてのんびりしてるよ。"]]
+  },
+  {
+   "key":"planazo","lang":"es","group":"朋友","topics":["outings","friends"],"target":"planazo","title":"热情回应朋友的周末提议",
+   "register":"西班牙口语 · 朋友间热情赞同","tip":"在 plan 后面加上 -azo，夸这个安排特别棒。单说 ¡Qué planazo! 是在夸提议，确定要去可以再加一句 ¡Me apunto!。",
+   "match":["qué buen plan","me parece un plan genial","suena a un buen plan","qué buena idea para el finde","好棒的安排","这个周末计划太棒了","这安排太赞了"],
+   "published":"2026-12-09","publisher":"Madrid Secreto","url":"https://madridsecreto.co/planes-diciembre-madrid/",
+   "examples":[["朋友提议周日去野餐，夸这个主意好，再说你也去。","¡Qué planazo! ¡Me apunto!","¡Qué buen plan! Yo también voy."],["朋友问你想不想去看露天电影。说你觉得这安排特别棒。","¿Cine al aire libre? ¡Me parece un planazo!","¿Cine al aire libre? Me parece una idea estupenda."]]
+  }
+ ]
+}
