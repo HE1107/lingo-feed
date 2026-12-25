@@ -1,0 +1,82 @@
+[
+ {
+  "lang": "en",
+  "id": "en:slang:lock",
+  "target": "lock in"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:cooked",
+  "target": "we're cooked"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:cooking",
+  "target": "you're cooking"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:lowkey",
+  "target": "low-key"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:fairs",
+  "target": "fairs"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:giving",
+  "target": "it’s giving …"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:rage",
+  "target": "rage bait"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:aura",
+  "target": "aura farming"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:ping",
+  "target": "ping me"
+ },
+ {
+  "lang": "en",
+  "id": "en:slang:heads",
+  "target": "a heads-up"
+ },
+ {
+  "lang": "yue",
+  "id": "yue:slang:wild",
+  "target": "大癲"
+ },
+ {
+  "lang": "yue",
+  "id": "yue:slang:best",
+  "target": "世一"
+ },
+ {
+  "lang": "ja",
+  "id": "ja:slang:mero",
+  "target": "メロい"
+ },
+ {
+  "lang": "ja",
+  "id": "ja:slang:metsu",
+  "target": "〜すぎて滅"
+ },
+ {
+  "lang": "es",
+  "id": "es:slang:renta",
+  "target": "me renta"
+ },
+ {
+  "lang": "es",
+  "id": "es:slang:quest",
+  "target": "misión secundaria"
+ }
+]
