@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "items": [
   {
    "key": "clutch",
@@ -433,6 +433,150 @@
      "你想吐槽那款游戏很轻松但也有点廉价。",
      "La verdad, es bastante friendslop.",
      "La verdad, es un juego bastante simple y ligero."
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "pervert-glasses",
+   "group": "网络",
+   "topics": [
+    "tech",
+    "online"
+   ],
+   "target": "pervert glasses",
+   "title": "给新奇科技取个带点警惕的叫法",
+   "register": "英式/美式口语和评论语气，带明显批评与警示；适合讨论隐私、科技伦理，不适合当面羞辱个人",
+   "tip": "这是对带摄像头的智能眼镜的强烈贬称，强调偷拍、侵扰隐私的风险。语气很重，通常只在批评或讽刺时使用；不要用于中性介绍产品，也不要直接对人说，以免冒犯。",
+   "match": [
+    "批评会偷拍的智能眼镜",
+    "吐槽带摄像头的可穿戴设备",
+    "强调隐私风险的贬称",
+    "用尖刻说法警告科技滥用",
+    "说设备看起来像偷拍工具"
+   ],
+   "published": "2026-11-23",
+   "publisher": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/nov/23/pervert-glasses-meta-word-of-the-year-macquarie-dictionary-nudify-aidr",
+   "examples": [
+    [
+     "你看到有人在咖啡馆戴着会录影的眼镜。",
+     "Those look like pervert glasses to me.",
+     "Those look like camera glasses to me."
+    ],
+    [
+     "团队讨论这类产品的隐私问题。",
+     "Calling them pervert glasses makes the privacy issue obvious.",
+     "Calling them camera glasses makes the privacy issue obvious."
+    ]
+   ]
+  },
+  {
+   "lang": "yue",
+   "key": "dope",
+   "group": "朋友",
+   "topics": [
+    "friends",
+    "shopping",
+    "tech"
+   ],
+   "target": "Dope",
+   "title": "用港式口語讚一樣嘢好掂",
+   "register": "香港口語，朋友之間或輕鬆社交場合可用；偏年輕、潮流感，正式會議不建議",
+   "tip": "文中用法是讚「好正、好勁」。可形容食物、產品、音樂、設計等。注意別在太正式或對長輩的場合硬用，會顯得不夠莊重。",
+   "match": [
+    "讚一樣嘢好正",
+    "話個產品好勁",
+    "稱讚設計好有型",
+    "表示很喜歡某樣東西",
+    "輕鬆地說很出色"
+   ],
+   "published": "2026-12-09",
+   "publisher": "HK01",
+   "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420075/google%E5%B9%B4%E5%BA%A6%E7%86%B1%E6%90%9C-brian%E8%AE%9A%E7%87%92%E9%B5%9D%E4%BB%A4-dope-%E4%B8%8A%E7%94%A8%E8%AA%9E%E6%A6%9C%E9%A6%96-jhgg%E9%BB%9E%E8%A7%A3",
+   "examples": [
+    [
+     "你試咗朋友新買嘅耳機。",
+     "呢對耳機真係 Dope。",
+     "呢對耳機真係好正。"
+    ],
+    [
+     "同事帶你去睇一個新設計。",
+     "個 layout 好 Dope。",
+     "個 layout 好靚。"
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "key": "farmear-aura",
+   "group": "朋友",
+   "topics": [
+    "friends",
+    "online",
+    "shopping",
+    "tech"
+   ],
+   "target": "farmear aura",
+   "title": "有人很会营造个人气场时怎么说",
+   "register": "西班牙西语网络和口语语气，偏年轻、轻松；适合熟人聊天，不适合正式演讲或严肃书写",
+   "tip": "指刻意经营一种有型、有存在感、很会“出片”的个人气场。常见于社媒、穿搭、拍照、品牌感讨论。注意别用来嘲笑外貌或阶层。",
+   "match": [
+    "营造个人气场",
+    "显得很有存在感",
+    "打造很会出片的形象",
+    "强调穿搭和氛围感",
+    "说某人很会经营形象"
+   ],
+   "published": "2026-12-28",
+   "publisher": "20 Minutos",
+   "url": "https://www.20minutos.es/nacional/farmear-aura-six-seven-las-palabras-memes-expresiones-que-han-marcado-lenguaje-2026_7075404_0.html",
+   "examples": [
+    [
+     "朋友今天穿搭很有风格，拍照也很上镜。",
+     "Está farmear aura total.",
+     "Tiene mucha presencia."
+    ],
+    [
+     "同事分享自己新做的个人主页。",
+     "Quiere farmear aura con su perfil.",
+     "Quiere proyectar una imagen muy cuidada con su perfil."
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "key": "muy-ia",
+   "group": "同事",
+   "topics": [
+    "tech",
+    "work",
+    "online"
+   ],
+   "target": "muy IA",
+   "title": "把太像机器做的东西说出来",
+   "register": "西班牙西语口语，适合讨论科技、内容生成或设计；在同事间可轻松使用，但避免拿来直接否定人的劳动",
+   "tip": "用来形容某物太自动化、太整齐、太像 AI 生成，带一点批评或调侃。适合谈文案、图片、流程、客服回复等；若对方认真创作，直接说可能显得刻薄。",
+   "match": [
+    "太像AI做出来",
+    "显得很机械",
+    "过于自动化",
+    "带点人工智能味道的批评",
+    "说东西不够自然"
+   ],
+   "published": "2026-12-28",
+   "publisher": "20 Minutos",
+   "url": "https://www.20minutos.es/nacional/farmear-aura-six-seven-las-palabras-memes-expresiones-que-han-marcado-lenguaje-2026_7075404_0.html",
+   "examples": [
+    [
+     "你看到一段文案很工整，但没什么人味。",
+     "Está muy IA.",
+     "Está demasiado automatizado."
+    ],
+    [
+     "同事发来一张修得很假的宣传图。",
+     "La imagen se ve muy IA.",
+     "La imagen se ve muy artificial."
     ]
    ]
   }
