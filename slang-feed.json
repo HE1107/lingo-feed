@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "items": [
   {
    "key": "clutch",
@@ -577,6 +577,111 @@
      "同事发来一张修得很假的宣传图。",
      "La imagen se ve muy IA.",
      "La imagen se ve muy artificial."
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "mogging",
+   "group": "网络",
+   "topics": [
+    "online",
+    "friends",
+    "gaming"
+   ],
+   "target": "mogging",
+   "title": "用英文口语说“碾压式显得更强”",
+   "register": "英美网络口语；朋友或熟人聊天时可用，语气偏俏皮、带一点调侃。",
+   "tip": "指某人/某事在比较中明显更占优势、把别人衬得逊色。多见于社媒和年轻人口语，正式场合不宜用；别拿来羞辱真实个人。",
+   "match": [
+    "outshine someone / 压过别人",
+    "make someone look bad by comparison / 对比之下显得更差",
+    "steal the spotlight / 抢走风头",
+    "be way ahead / 明显更胜一筹"
+   ],
+   "published": "2026-11-03",
+   "publisher": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/03/mogging-crowned-collins-word-of-the-year",
+   "examples": [
+    [
+     "朋友发来新照片，想夸对方今天状态很好。",
+     "You’re mogging everyone in that outfit.",
+     "You look way better than everyone else in that outfit."
+    ],
+    [
+     "同事的新方案比我们这版更成熟。",
+     "Their deck is mogging ours right now.",
+     "Their deck is outperforming ours right now."
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "key": "six-seven",
+   "group": "网络",
+   "topics": [
+    "online",
+    "friends",
+    "gaming"
+   ],
+   "target": "six seven",
+   "title": "学会用英语潮梗表达“那个感觉”",
+   "register": "西班牙本地媒体提到的网络潮流用语；适合朋友闲聊、社媒评论，语气轻松，偏年轻人口吻。",
+   "tip": "这是一个流行的网络表达/梗，不是固定语义很强的正式词。别在正式写作或严肃场合硬塞，容易显得莫名其妙。",
+   "match": [
+    "网络梗式回应",
+    "跟风式表达",
+    "轻松带过",
+    "年轻人口头禅"
+   ],
+   "published": "2026-12-09",
+   "publisher": "RTVE",
+   "url": "https://amp.rtve.es/noticias/20261209/farmear-aura-bola-negra-eclipse-mundial-busqueda-google-espana-2026/17347210.shtml",
+   "examples": [
+    [
+     "朋友问你看完表演后的反应，你想用一点梗感。",
+     "Six seven, that was wild.",
+     "That was pretty wild."
+    ],
+    [
+     "群聊里大家在刷同一个热门动作梗。",
+     "Yeah, six seven all the way.",
+     "Yeah, that trend is everywhere."
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "key": "fomo",
+   "group": "朋友",
+   "topics": [
+    "friends",
+    "outings",
+    "online"
+   ],
+   "target": "FOMO",
+   "title": "用西语媒体常见缩写说“怕错过”",
+   "register": "西班牙语日常和网络语气；朋友聊天、社媒发言都能用，偏口语。",
+   "tip": "指“害怕错过活动或体验”的心理，常和聚会、演出、旅行相关。可用于自嘲或分析别人心态，但别把它当成所有不想参加活动的理由。",
+   "match": [
+    "害怕错过",
+    "不想漏掉机会",
+    "担心没去会后悔",
+    "被社交压力推着走"
+   ],
+   "published": "2026-09-12",
+   "publisher": "RTVE",
+   "url": "https://www.rtve.es/noticias/20260912/fomo-jomo-fenomeno-basado-idea-perderse-experiencias-polariza-generacion/17195466.shtml",
+   "examples": [
+    [
+     "朋友说自己其实不想去，但又怕错过大家都在聊的活动。",
+     "Eso es puro FOMO.",
+     "Eso es miedo a perderse el plan."
+    ],
+    [
+     "你想解释为什么明明累了还是去参加聚会。",
+     "Iba por FOMO, la verdad.",
+     "Fui porque no quería perderme la experiencia."
     ]
    ]
   }
