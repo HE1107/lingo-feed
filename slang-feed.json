@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "items": [
   {
    "key": "clutch",
@@ -682,6 +682,41 @@
      "你想解释为什么明明累了还是去参加聚会。",
      "Iba por FOMO, la verdad.",
      "Fui porque no quería perderme la experiencia."
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "key": "a-tope",
+   "group": "同事",
+   "topics": [
+    "work",
+    "online"
+   ],
+   "target": "a tope",
+   "title": "说清现在很忙",
+   "register": "西班牙口语，对同事或朋友都常见，语气自然",
+   "tip": "表示“很满、很忙、强度很高”。可以说工作量、日程、现场气氛；不适合正式书面报告里反复使用。",
+   "match": [
+    "a tope：忙到极点",
+    "非常忙",
+    "全力以赴",
+    "满档",
+    "强度很高"
+   ],
+   "published": "2026-10-26",
+   "publisher": "RTVE",
+   "url": "https://www.rtve.es/noticias/20261026/gernika-viste-gala-mantiene-precios-feria-ultimo-lunes-octubre/17283318.shtml",
+   "examples": [
+    [
+     "同事问你这周过得怎么样。",
+     "Voy a tope esta semana.",
+     "Estoy muy ocupado esta semana."
+    ],
+    [
+     "你想说项目现在节奏非常满。",
+     "Estamos a tope con el proyecto.",
+     "Estamos muy ocupados con el proyecto."
     ]
    ]
   }
